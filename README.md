@@ -51,19 +51,17 @@ The project aims to bridge theoretical actuarial knowledge with practical applic
 
 ## Tools & Technologies
 
-### Python
+- Python
 
-- Pandas and NumPy
+  - Pandas and NumPy
+  - Matplotlib
+  - Jupyter Notebook
 
-- Matplotlib
+- Excel
 
-- Jupyter Notebook
+- Power BI
 
-### Excel
-
-### Power BI
-
-### Important Notes
+** Important Notes **
 
 This is an educational actuarial modelling project using historical mortality data and a synthetic insurance portfolio. The pricing and reserving calculations are based on simplified assumptions and are not intended to represent actual commercial insurance products or regulatory valuation results.
 
