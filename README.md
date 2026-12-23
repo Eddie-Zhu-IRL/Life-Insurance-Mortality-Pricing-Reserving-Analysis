@@ -18,3 +18,93 @@ The project aims to bridge theoretical actuarial knowledge with practical applic
 - Calculate prospective policy reserves and analyse portfolio liabilities.
 - Present findings through Python visualisations and Power BI.
 
+## Project Methodology
+
+### Phase 1 – Mortality Analysis
+
+- Explore Irish mortality data.
+- Compare mortality rates between males and females.
+- Investigate age-specific mortality patterns and life expectancy.
+
+### Phase 2 – Life Table Construction & Validation
+
+- Examine female and male life tables.
+- Reconstruct mortality and survival calculations.
+- Validate key actuarial functions, including qx, lx, dx, Lx, Tx and ex.
+
+### Phase 3 – Term Life Insurance Pricing
+
+- Generate a synthetic insurance portfolio.
+
+- Apply age- and sex-specific mortality assumptions.
+- Calculate annual death probabilities and survival probabilities.
+- Calculate expected present values of benefits and premium annuities.
+- Derive annual net premiums using the equivalence principle.
+- Analyse premium differences by sex and policy term.
+
+### Phase 4 – Life Insurance Reserving
+
+- Project future claims and premium cash flows.
+- Calculate prospective policy-level reserves.
+- Analyse reserve development over policy duration.
+- Aggregate and validate portfolio-level reserves.
+
+## Tools & Technologies
+
+### Python
+
+- Pandas and NumPy
+
+- Matplotlib
+
+- Jupyter Notebook
+
+### Excel
+
+### Power BI
+
+### Important Notes
+
+This is an educational actuarial modelling project using historical mortality data and a synthetic insurance portfolio. The pricing and reserving calculations are based on simplified assumptions and are not intended to represent actual commercial insurance products or regulatory valuation results.
+
+## Project Structure
+
+*Repository structure will be updated as the project develops.*
+```
+life-insurance-project/
+│
+├── data/
+├── notebooks/
+│   ├── 01_mortality_analysis.ipynb
+│   ├── 02_life_table_construction.ipynb
+│   ├── 03_term_life_pricing.ipynb
+│   └── 04_life_portfolio_analysis.ipynb
+│
+├── visualisations/
+│
+└── README.md
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
