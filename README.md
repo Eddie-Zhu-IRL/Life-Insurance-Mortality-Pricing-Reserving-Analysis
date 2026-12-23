@@ -11,16 +11,10 @@ The project aims to bridge theoretical actuarial knowledge with practical applic
 ## Project Objectives
 
 - Analyse mortality patterns by age and sex.
-
 - Construct and validate actuarial life table calculations.
-
 - Apply mortality assumptions to a synthetic term life insurance portfolio.
-
 - Calculate survival probabilities and expected death benefits.
-
 - Derive annual net premiums using the equivalence principle.
-
 - Calculate prospective policy reserves and analyse portfolio liabilities.
-
 - Present findings through Python visualisations and Power BI.
 
