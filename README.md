@@ -20,7 +20,7 @@ The project aims to bridge theoretical actuarial knowledge with practical applic
 
 ## Data Sources
 
-Human Mortality Database [(HMD)]https://www.mortality.org/Home/Index
+Human Mortality Database [(HMD)][https://www.mortality.org/Home/Index]
 
 Country: Ireland
 
