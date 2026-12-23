@@ -26,15 +26,13 @@ Country: Ireland
 
 Data year: 2022
 
-Mortality rates and life table information
-
-Female and male mortality experience
+- Mortality rates and life table information
+- Female and male mortality experience
 
 Synthetic Insurance Portfolio
 
-A synthetic portfolio of 1,000 term life insurance policies was created for pricing and reserving exercises.
-
-The portfolio includes policy characteristics such as age at entry, sex, policy term and sum assured.
+- A synthetic portfolio of 1,000 term life insurance policies was created for pricing and reserving exercises.
+- The portfolio includes policy characteristics such as age at entry, sex, policy term and sum assured.
 
 ## Project Methodology
 
