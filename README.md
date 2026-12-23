@@ -18,6 +18,24 @@ The project aims to bridge theoretical actuarial knowledge with practical applic
 - Calculate prospective policy reserves and analyse portfolio liabilities.
 - Present findings through Python visualisations and Power BI.
 
+## Data Sources
+
+Human Mortality Database [(HMD)]https://www.mortality.org/Home/Index
+
+Country: Ireland
+
+Data year: 2022
+
+Mortality rates and life table information
+
+Female and male mortality experience
+
+Synthetic Insurance Portfolio
+
+A synthetic portfolio of 1,000 term life insurance policies was created for pricing and reserving exercises.
+
+The portfolio includes policy characteristics such as age at entry, sex, policy term and sum assured.
+
 ## Project Methodology
 
 ### Phase 1 – Mortality Analysis
