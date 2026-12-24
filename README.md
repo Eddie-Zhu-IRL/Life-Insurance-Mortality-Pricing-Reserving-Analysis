@@ -88,9 +88,9 @@ This is an educational actuarial modelling project using historical mortality da
 life-insurance-project/
 │
 ├── data/
-├── notebooks/
+├── python/
 │   ├── 01_mortality_analysis.ipynb
-│   ├── 02_life_table_construction.ipynb
+│   ├── 02_life_table.ipynb
 │   ├── 03_term_life_pricing.ipynb
 │   └── 04_life_portfolio_analysis.ipynb
 │
