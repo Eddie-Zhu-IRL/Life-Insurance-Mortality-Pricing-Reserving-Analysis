@@ -93,6 +93,7 @@ life-insurance-project/
 │   ├── 02_life_table.ipynb
 │   ├── 03_term_life_pricing.ipynb
 │   └── 04_life_portfolio_analysis.ipynb
+│   └── 05_life_insurance_reserving.ipynb
 │
 ├── visualisations/
 │
