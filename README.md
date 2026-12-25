@@ -135,7 +135,7 @@ Further validation and interpretation of the portfolio-level results are ongoing
 
 This is an educational actuarial modelling project using historical mortality data and a synthetic insurance portfolio. The pricing and reserving calculations are based on simplified assumptions and are not intended to represent actual commercial insurance products or regulatory valuation results.
 
-## Project Structure
+## 7. Project Structure
 
 *Repository structure will be updated as the project develops.*
 ```
@@ -149,14 +149,34 @@ life-insurance-project/
 │   └── 04_life_portfolio_analysis.ipynb
 │   └── 05_life_insurance_reserving.ipynb
 │
-├── visualisations/
+├── visualizations/
 │
 └── README.md
 ```
 
+## 8. Assumptions & Limitations
 
+This is an educational actuarial modelling project based on historical Irish mortality data and a synthetic insurance portfolio.
 
+The pricing and reserving calculations use simplified assumptions, including:
 
+- Historical 2022 mortality rates as the basis for mortality assumptions.
+- Deterministic mortality and interest rate assumptions.
+- A fixed annual interest rate of 3% in the main pricing and reserving examples.
+- Simplified individual term life insurance cash flows.
+- No allowance for expenses, commissions, profit margins, policy lapses, reinsurance or capital requirements.
+
+The results are intended to demonstrate actuarial methodologies and are not representative of actual commercial insurance pricing or regulatory valuation results.
+
+## 9. Future Development
+
+Planned improvements include:
+
+- Final review and documentation of portfolio-level reserving results.
+- Additional sensitivity and scenario analysis.
+- Improved visualisations of premium and reserve development.
+- Power BI portfolio dashboard.
+- Further interpretation of actuarial findings and model limitations.
 
 
 
