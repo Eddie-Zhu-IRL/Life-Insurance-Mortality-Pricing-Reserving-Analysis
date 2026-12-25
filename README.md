@@ -2,11 +2,13 @@
 
 ## Project Overview
 
-This project explores the actuarial principles and practical calculations behind individual term life insurance.
+This project explores the actuarial principles and practical calculations of individual term life insurance using Irish mortality data.
 
-Using mortality data from the Human Mortality Database (HMD) for Ireland (2022), I am developing a Python-based actuarial analysis covering mortality investigation, life table construction, term life insurance pricing and prospective reserving.
+Using mortality data from the Human Mortality Database (HMD) for Ireland (2022), I am developing a Python-based actuarial analysis covering mortality investigation, life table construction and validation, term life insurance pricing, synthetic portfolio analysis and prospective reserving.
 
-The project aims to bridge theoretical actuarial knowledge with practical applications in life insurance.
+The project aims to apply actuarial concepts to practical life insurance calculations, connecting theoretical knowledge with the modelling of insurance premiums and liabilities.
+
+**Project status**: Core mortality, life table and pricing analysis completed. Portfolio analysis and reserving work completed to an initial stage, with final review and documentation ongoing.
 
 ## Project Objectives
 
