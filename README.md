@@ -12,13 +12,14 @@ The project aims to apply actuarial concepts to practical life insurance calcula
 
 ## Project Objectives
 
-- Analyse mortality patterns by age and sex.
+- Analyze Irish mortality patterns by age and sex.
 - Construct and validate actuarial life table calculations.
+- Calculate age-specific survival and death probabilities.
 - Apply mortality assumptions to a synthetic term life insurance portfolio.
-- Calculate survival probabilities and expected death benefits.
 - Derive annual net premiums using the equivalence principle.
-- Calculate prospective policy reserves and analyse portfolio liabilities.
-- Present findings through Python visualisations and Power BI.
+- Calculate prospective policy reserves.
+- Analyze premium and reserve development across a portfolio.
+- Present findings through Python visualisations.
 
 ## Data Sources
 
@@ -33,7 +34,7 @@ Data year: 2022
 
 Synthetic Insurance Portfolio
 
-- A synthetic portfolio of 1,000 term life insurance policies was created for pricing and reserving exercises.
+- A synthetic portfolio of 1,000 individual term life insurance policies was generated for pricing and reserving exercises.
 - The portfolio includes policy characteristics such as age at entry, sex, policy term and sum assured.
 
 ## Project Methodology
@@ -41,14 +42,21 @@ Synthetic Insurance Portfolio
 ### Phase 1 – Mortality Analysis
 
 - Explore Irish mortality data.
+- Examine age-specific mortality patterns.
 - Compare mortality rates between males and females.
-- Investigate age-specific mortality patterns and life expectancy.
+- Investigate age-specific mortality trends and life expectancy.
 
 ### Phase 2 – Life Table Construction & Validation
 
 - Examine female and male life tables.
-- Reconstruct mortality and survival calculations.
-- Validate key actuarial functions, including qx, lx, dx, Lx, Tx and ex.
+- Reconstruct key actuarial life table calculations.
+- Validate key actuarial functions, including
+  - q_x: probability of death
+  - l_x: number of survivors
+  - d_x: number of death
+  - L_x: person-years lived
+  - T_x: total future person_years
+  - e_x: life expectancy
 
 ### Phase 3 – Term Life Insurance Pricing
 
