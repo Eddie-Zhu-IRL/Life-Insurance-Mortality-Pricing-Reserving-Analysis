@@ -104,6 +104,21 @@ The calculated annual net premiums are:
 | Net Single Premium | €2,548.71 | €3,965.34 |
 | Annual Net Premium | €168.17 | €263.22 |
 
+**Portfolio Analysis**
+
+Rules used at synthetic data generation:
+
+- Portfolio size: 1,000 synthetic policies.
+- Entry ages: 25–65.
+- Policy terms: 10, 15, 20, 25 and 30 years.
+- Sum assured: €50,000–€500,000.
+
+**Reserving Analysis**
+
+Prospective reserves have been calculated at policy level using the difference between the present value of future benefits and the present value of future premiums.
+
+Further validation and interpretation of the portfolio-level results are ongoing.
+
 ## 6. Tools & Technologies
 
 - Python
