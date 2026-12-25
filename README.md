@@ -1,6 +1,6 @@
 # Life-Insurance-Mortality-Pricing-Reserving-Analysis
 
-## Project Overview
+## 1. Project Overview
 
 This project explores the actuarial principles and practical calculations of individual term life insurance using Irish mortality data.
 
@@ -10,7 +10,7 @@ The project aims to apply actuarial concepts to practical life insurance calcula
 
 **Project status**: Core mortality, life table and pricing analysis completed. Portfolio analysis and reserving work completed to an initial stage, with final review and documentation ongoing.
 
-## Project Objectives
+## 2. Project Objectives
 
 - Analyze Irish mortality patterns by age and sex.
 - Construct and validate actuarial life table calculations.
@@ -21,7 +21,7 @@ The project aims to apply actuarial concepts to practical life insurance calcula
 - Analyze premium and reserve development across a portfolio.
 - Present findings through Python visualisations.
 
-## Data Sources
+## 3. Data Sources
 
 Human Mortality Database [(HMD)](https://www.mortality.org/Home/Index)
 
@@ -37,7 +37,7 @@ Synthetic Insurance Portfolio
 - A synthetic portfolio of 1,000 individual term life insurance policies was generated for pricing and reserving exercises.
 - The portfolio includes policy characteristics such as age at entry, sex, policy term and sum assured.
 
-## Project Methodology
+## 4. Project Methodology
 
 ### Phase 1 – Mortality Analysis
 
@@ -60,20 +60,28 @@ Synthetic Insurance Portfolio
 
 ### Phase 3 – Term Life Insurance Pricing
 
-- Generate a synthetic insurance portfolio.
-
-- Apply age- and sex-specific mortality assumptions.
+- Establish pricing assumptions for individual term life insurance.
 - Calculate annual death probabilities and survival probabilities.
-- Calculate expected present values of benefits and premium annuities.
+- Calculate expected present values of benefits and future premium annuities.
 - Derive annual net premiums using the equivalence principle.
+- Examine premium differences by age, sex, policy term and interest rate.
+
+### Phase 4 – Synthetic Portfolio Analysis
+
+- Generate a synthetic insurance portfolio of 1000 term life insurance policies.
+- Apply age- and sex-specific mortality assumptions.
+- Calculate annual net premiums at policy level.
 - Analyse premium differences by sex and policy term.
 
-### Phase 4 – Life Insurance Reserving
+### Phase 5 – Life Insurance Reserving
 
 - Project future claims and premium cash flows.
+- Calculate expected present values of future death benefits.
+- Calculate expected present values of future premiums.
 - Calculate prospective policy-level reserves.
 - Analyse reserve development over policy duration.
 - Aggregate and validate portfolio-level reserves.
+- Perform validation checks on the reserve calculations.
 
 ## Tools & Technologies
 
