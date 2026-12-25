@@ -123,13 +123,13 @@ Further validation and interpretation of the portfolio-level results are ongoing
 
 - Python
 
-  - Pandas and NumPy: data processing
-  - Matplotlib: visualization
-  - Jupyter Notebook: script
+  - Pandas and NumPy: Data manipulation and actuarial calculations
+  - Matplotlib: Data visualization
+  - Jupyter Notebook: Analysis and documentation
 
-- Excel
+- Excel: Data inspection and supporting calculations
 
-- Power BI
+- Power BI: Portfolio visualization and reporting
 
 **Important Notes**
 
