@@ -83,7 +83,28 @@ Synthetic Insurance Portfolio
 - Aggregate and validate portfolio-level reserves.
 - Perform validation checks on the reserve calculations.
 
-## Tools & Technologies
+## 5. Preliminary Results
+
+The following results are based on the current modelling assumptions and completed calculations.
+
+**Term Life Insurance Pricing Example**
+
+For a 20-year term life insurance policy with:
+
+- Entry age: 40
+- Sum assured: €100,000
+- Annual interest rate: 3%
+- Death benefit payable at the end of the year of death
+- Annual premiums payable in advance
+
+The calculated annual net premiums are:
+
+| | Female | Male |
+| :--- | ---: | ---: |
+| Net Single Premium | €2,548.71 | €3,965.34 |
+| Annual Net Premium | €168.17 | €263.22 |
+
+## 6. Tools & Technologies
 
 - Python
 
