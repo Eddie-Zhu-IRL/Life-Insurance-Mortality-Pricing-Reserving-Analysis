@@ -64,7 +64,7 @@ Synthetic Insurance Portfolio
 
 - Establish pricing assumptions for individual term life insurance.
 - Calculate annual death probabilities and survival probabilities.
-- Calculate expected present values of benefits and future premium annuities.
+- Calculate expected present values of future death benefits and future premium annuities.
 - Derive annual net premiums using the equivalence principle.
 - Examine premium differences by age, sex, policy term and interest rate.
 
@@ -105,6 +105,8 @@ The calculated annual net premiums are:
 | :--- | ---: | ---: |
 | Net Single Premium | €2,548.71 | €3,965.34 |
 | Annual Net Premium | €168.17 | €263.22 |
+
+*These are illustrative net premiums calculated using the equivalence principle, without allowances for expenses, profit margins or other commercial pricing adjustments.*
 
 **Portfolio Analysis**
 
