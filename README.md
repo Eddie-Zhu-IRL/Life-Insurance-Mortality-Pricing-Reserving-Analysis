@@ -16,7 +16,7 @@ The project applies actuarial concepts to practical life insurance calculations,
 - Construct and validate actuarial life table calculations.
 - Calculate age-specific survival and death probabilities.
 - Apply mortality assumptions to a synthetic term life insurance portfolio.
-- Derive annual net premiums using the equivalence principle.
+- Derive annual net premium using the equivalence principle.
 - Calculate prospective policy reserves.
 - Analyze premium and reserve development across a portfolio.
 - Present findings through Python visualisations.
@@ -53,7 +53,7 @@ Synthetic Insurance Portfolio
 - Examine female and male life tables.
 - Reconstruct key actuarial life table calculations.
 - Validate key actuarial functions, including
-  - q_x: Probability of death between ages x and x+n
+  - q_x: Probability of death between ages x and x+1
   - l_x: Number of survivors at exact age x, assuming l(0) = 100,000
   - d_x: Number of deaths between ages x and x+n
   - L_x: Number of person-years lived between ages x and x+n
@@ -65,21 +65,21 @@ Synthetic Insurance Portfolio
 - Establish pricing assumptions for individual term life insurance.
 - Calculate annual death probabilities and survival probabilities.
 - Calculate expected present values of future death benefits and future premium annuities.
-- Derive annual net premiums using the equivalence principle.
+- Derive annual net premium using the equivalence principle.
 - Examine premium differences by age, sex, policy term and interest rate.
 
 ### Phase 4 – Synthetic Portfolio Analysis
 
-- Generate a synthetic insurance portfolio of 1000 term life insurance policies.
+- Generate a synthetic insurance portfolio of 1,000 term life insurance policies.
 - Apply age- and sex-specific mortality assumptions.
-- Calculate annual net premiums at policy level.
+- Calculate annual net premium at policy level.
 - Analyse premium differences by sex and policy term.
 
 ### Phase 5 – Life Insurance Reserving
 
 - Project future claims and premium cash flows.
 - Calculate expected present values of future death benefits.
-- Calculate expected present values of future premiums.
+- Calculate expected present values of future premium.
 - Calculate prospective policy-level reserves.
 - Analyse reserve development over policy duration.
 - Aggregate and validate portfolio-level reserves.
@@ -97,16 +97,16 @@ For a 20-year term life insurance policy with:
 - Sum assured: €100,000
 - Annual interest rate: 3%
 - Death benefit payable at the end of the year of death
-- Annual premiums payable in advance
+- Annual premium payable in advance
 
 The calculated annual net premiums are:
 
 | | Female | Male |
 | :--- | ---: | ---: |
-| Net Single Premium | €2,548.71 | €3,965.34 |
+| Net Single Premium | €2,548.72 | €3,965.27 |
 | Annual Net Premium | €168.17 | €263.22 |
 
-*These are illustrative net premiums calculated using the equivalence principle, without allowances for expenses, profit margins or other commercial pricing adjustments.*
+*These are illustrative annual net premium calculated using the equivalence principle, without allowances for expenses, profit margins or other commercial pricing adjustments.*
 
 **Portfolio Analysis**
 
@@ -139,17 +139,14 @@ Portfolio-level results are used to examine how expected reserves develop over t
   - Matplotlib: Data visualization
   - Jupyter Notebook: Analysis and documentation
 
-- Excel: Data inspection and supporting calculations
-
-- Power BI: Portfolio visualization and reporting
-
 **Important Notes**
 
 This is an educational actuarial modelling project using historical mortality data and a synthetic insurance portfolio. The pricing and reserving calculations are based on simplified assumptions and are not intended to represent actual commercial insurance products or regulatory valuation results.
 
 ## 7. Project Structure
 
-*Repository structure will be updated as the project develops.*
+Current repository structure
+
 ```
 life-insurance-project/
 │
