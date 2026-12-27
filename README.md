@@ -185,10 +185,10 @@ The results are intended to demonstrate actuarial methodologies and are not repr
 Planned improvements include:
 
 - Final review and documentation of portfolio-level reserving results.
-- Additional sensitivity and scenario analysis.
+- Refine the interpretation of portfolio-level pricing and reserving results.
 - Improved visualisations of premium and reserve development.
 - Power BI portfolio dashboard.
-- Further interpretation of actuarial findings and model limitations.
+- Identify potential extensions to the assumptions and modelling approach.
 
 
 
