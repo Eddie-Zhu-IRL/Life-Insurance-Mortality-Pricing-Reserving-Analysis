@@ -122,10 +122,14 @@ Individual policy premiums are calculated using the relevant sex-specific mortal
 **Reserving Analysis**
 
 Prospective reserves have been calculated at policy level using the difference between the present value of future benefits and the present value of future premiums.
+
 $$
-Prospective reserve = EPV of future benefits − EPV of future premiums
+\text{Prospective Reserve} = \text{EPV of Future Benefits} - \text{EPV of Future Premiums}
 $$
-Further validation and interpretation of the portfolio-level results are ongoing.
+
+The calculations reflect the remaining policy term, attained age, mortality assumptions and future premium payments at each valuation duration.
+
+Portfolio-level results are used to examine how expected reserves develop over the duration of the policies.
 
 ## 6. Tools & Technologies
 
