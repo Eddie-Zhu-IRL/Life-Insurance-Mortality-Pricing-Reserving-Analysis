@@ -6,9 +6,9 @@ This project explores the actuarial principles and practical calculations of ind
 
 Using mortality data from the Human Mortality Database (HMD) for Ireland (2022), I am developing a Python-based actuarial analysis covering mortality investigation, life table construction and validation, term life insurance pricing, synthetic portfolio analysis and prospective reserving.
 
-The project aims to apply actuarial concepts to practical life insurance calculations, connecting theoretical knowledge with the modelling of insurance premiums and liabilities.
+The project applies actuarial concepts to practical life insurance calculations, connecting theoretical knowledge with the modelling of insurance premiums and liabilities.
 
-**Project status**: Core mortality, life table and pricing analysis completed. Portfolio analysis and reserving work completed to an initial stage, with final review and documentation ongoing.
+**Project status**: Core mortality, life table and validation, term life pricing analysis, synthetic portfolio analysis and prospective reserving have been completed. Final review and documentation are ongoing.
 
 ## 2. Project Objectives
 
@@ -36,6 +36,8 @@ Synthetic Insurance Portfolio
 
 - A synthetic portfolio of 1,000 individual term life insurance policies was generated for pricing and reserving exercises.
 - The portfolio includes policy characteristics such as age at entry, sex, policy term and sum assured.
+
+*The portfolio is illustrative and does not represent actual policyholder or insurer data.*
 
 ## 4. Project Methodology
 
