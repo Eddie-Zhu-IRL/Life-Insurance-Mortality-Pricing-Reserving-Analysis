@@ -8,7 +8,7 @@ Using mortality data from the Human Mortality Database (HMD) for Ireland (2022),
 
 The project applies actuarial concepts to practical life insurance calculations, connecting theoretical knowledge with the modelling of insurance premiums and liabilities.
 
-**Project status**: Core mortality, life table and validation, term life pricing analysis, synthetic portfolio analysis and prospective reserving have been completed. Final review and documentation are ongoing.
+**Project status**: Core mortality analysis, life table construction and validation, term life pricing, synthetic portfolio analysis and prospective reserving have been completed. The project demonstrates an end-to-end educational actuarial modelling workflow using Irish mortality data and a synthetic life insurance portfolio.
 
 ## 2. Project Objectives
 
