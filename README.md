@@ -79,7 +79,7 @@ Synthetic Insurance Portfolio
 
 - Project future claims and premium cash flows.
 - Calculate expected present values of future death benefits.
-- Calculate expected present values of future premium.
+- Calculate the expected present values of future premiums.
 - Calculate prospective policy-level reserves.
 - Analyse reserve development over policy duration.
 - Aggregate and validate portfolio-level reserves.
@@ -106,7 +106,7 @@ The calculated annual net premiums are:
 | Net Single Premium | €2,548.72 | €3,965.27 |
 | Annual Net Premium | €168.17 | €263.22 |
 
-*These are illustrative annual net premium calculated using the equivalence principle, without allowances for expenses, profit margins or other commercial pricing adjustments.*
+*These are illustrative net premium calculated using the equivalence principle, without allowances for expenses, profit margins or other commercial pricing adjustments.*
 
 **Portfolio Analysis**
 
@@ -182,7 +182,6 @@ The results are intended to demonstrate actuarial methodologies and are not repr
 
 Planned improvements include:
 
-- Final review and documentation of portfolio-level reserving results.
 - Refine the interpretation of portfolio-level pricing and reserving results.
 - Improved visualisations of premium and reserve development.
 - Power BI portfolio dashboard.
