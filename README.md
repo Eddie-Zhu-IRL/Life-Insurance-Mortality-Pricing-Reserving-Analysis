@@ -55,8 +55,8 @@ Synthetic Insurance Portfolio
 - Validate key actuarial functions, including
   - q_x: Probability of death between ages x and x+1
   - l_x: Number of survivors at exact age x, assuming l(0) = 100,000
-  - d_x: Number of deaths between ages x and x+n
-  - L_x: Number of person-years lived between ages x and x+n
+  - d_x: Number of deaths between ages x and x+1
+  - L_x: Number of person-years lived between ages x and x+1
   - T_x: Number of person-years remaining after exact age x
   - e_x: Life expectancy at exact age x (in years)
 
