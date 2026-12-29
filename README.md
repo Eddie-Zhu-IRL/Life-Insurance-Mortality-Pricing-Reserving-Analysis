@@ -138,6 +138,7 @@ Portfolio-level results are used to examine how expected reserves develop over t
   - Pandas and NumPy: Data manipulation and actuarial calculations
   - Matplotlib: Data visualization
   - Jupyter Notebook: Analysis and documentation
+  - Seaborn: Visualization
 
 **Important Notes**
 
